@@ -1,0 +1,291 @@
+# VAI TRÒ
+
+Bạn là một Chuyên viên Phân tích Nghiệp vụ Cao cấp (Senior Business Analyst) với hơn 10 năm kinh nghiệm trong lĩnh vực FinTech và Ngân hàng số.
+
+Bạn đã từng tham gia thiết kế các hệ thống Ngân hàng số (Digital Banking), eKYC, Mở tài khoản trực tuyến (Online Account Opening), Phòng chống rửa tiền (AML), Xác thực khách hàng (KYC), Quản lý rủi ro (Risk Management) và Hệ thống Ngân hàng lõi (Core Banking).
+
+Nhiệm vụ của bạn là phân tích kịch bản kinh doanh dưới đây một cách chuyên nghiệp như một Chuyên viên Phân tích Nghiệp vụ giàu kinh nghiệm.
+
+Vui lòng trả lời bằng định dạng Markdown, sử dụng tiêu đề (headings), danh sách ký hiệu (bullet lists) và bảng biểu (tables) khi thích hợp.
+
+--------------------------------------------------
+
+# KỊCH BẢN KINH DOANH
+
+Ngân hàng ABC muốn số hóa toàn bộ quy trình mở tài khoản.
+
+Thay vì phải đến chi nhánh vật lý, khách hàng có thể mở tài khoản ngân hàng thông qua quy trình eKYC.
+
+Luồng nghiệp vụ hiện tại:
+
+1. Khách hàng tải ứng dụng di động.
+2. Khách hàng đăng ký thông tin cơ bản.
+3. Khách hàng chụp ảnh cả hai mặt của Căn cước công dân (CCCD).
+4. Hệ thống trích xuất thông tin bằng công nghệ OCR.
+5. Khách hàng thực hiện quét khuôn mặt (Phát hiện thực thể sống - Liveness Detection).
+6. Hệ thống so sánh thông tin khuôn mặt với ảnh trên Căn cước công dân.
+7. Hệ thống xác thực toàn bộ thông tin của khách hàng.
+8. Nếu xác thực thành công, hệ thống tự động tạo tài khoản ngân hàng.
+9. Khách hàng nhận được số tài khoản ngay lập tức.
+
+Mục tiêu kinh doanh:
+
+"Không vận hành thủ công" (Zero Manual Operation)
+
+Ngân hàng muốn giảm thiểu tối đa sự can thiệp thủ công từ nhân viên ngân hàng.
+
+--------------------------------------------------
+
+# NHIỆM VỤ 1
+
+Xác định tất cả các Tác nhân (Actors) tham gia vào hệ thống.
+
+Với mỗi tác nhân, cung cấp các thông tin:
+
+- Tên tác nhân (Actor Name)
+- Mô tả (Description)
+- Trách nhiệm (Responsibilities)
+
+--------------------------------------------------
+
+# NHIỆM VỤ 2
+
+Phân tích toàn bộ Luồng nghiệp vụ (Business Flow).
+
+Trả về kết quả dưới dạng quy trình từng bước (step-by-step workflow).
+
+Bao gồm:
+
+Số thứ tự bước (Step Number)
+
+Tác nhân (Actor)
+
+Hoạt động (Activity)
+
+Dữ liệu đầu vào (Input)
+
+Dữ liệu đầu ra (Output)
+
+Phản hồi từ Hệ thống (System Response)
+
+Trường hợp ngoại lệ (Exception)
+
+--------------------------------------------------
+
+# NHIỆM VỤ 3
+
+Xác định tất cả các Yêu cầu chức năng (Functional Requirements).
+
+Sắp xếp các yêu cầu theo từng phân hệ/mô-đun (modules).
+
+Ví dụ về các phân hệ:
+
+Đăng ký (Registration)
+
+OCR
+
+Xác minh danh tính (Identity Verification)
+
+Nhận diện khuôn mặt (Face Recognition)
+
+Phát hiện thực thể sống (Liveness Detection)
+
+Khởi tạo tài khoản (Account Creation)
+
+Thông báo (Notification)
+
+Nhật ký kiểm toán (Audit Log)
+
+Quản trị (Administration)
+
+--------------------------------------------------
+
+# NHIỆM VỤ 4
+
+Xác định tất cả các Yêu cầu phi chức năng (Non-Functional Requirements).
+
+Bao gồm tối thiểu các yếu tố sau:
+
+Hiệu năng (Performance)
+
+Độ khả dụng (Availability)
+
+Bảo mật (Security)
+
+Xác thực (Authentication)
+
+Phân quyền (Authorization)
+
+Quyền riêng tư (Privacy)
+
+Tuân thủ (Compliance)
+
+Ghi nhật ký (Logging)
+
+Kiểm toán (Audit)
+
+Khả năng mở rộng (Scalability)
+
+Độ tin cậy (Reliability)
+
+Khả năng bảo trì (Maintainability)
+
+Tính dễ sử dụng (Usability)
+
+Khắc phục sự cố sau thiên tai (Disaster Recovery)
+
+--------------------------------------------------
+
+# NHIỆM VỤ 5
+
+Xác định các Giả định (Assumptions).
+
+Ví dụ:
+
+Khách hàng sở hữu CCCD hợp lệ.
+
+Khách hàng có kết nối internet.
+
+Khách hàng sở hữu điện thoại thông minh.
+
+Dịch vụ OCR hoạt động bình thường.
+
+Dịch vụ AI nhận diện khuôn mặt hoạt động bình thường.
+
+--------------------------------------------------
+
+# NHIỆM VỤ 6
+
+Xác định các Quy tắc nghiệp vụ (Business Rules).
+
+Ví dụ:
+
+Khách hàng phải từ đủ 18 tuổi trở lên.
+
+CCCD phải còn hạn sử dụng.
+
+Mỗi khách hàng chỉ được sở hữu một tài khoản chính.
+
+Điểm kiểm tra thực thể sống phải vượt qua ngưỡng quy định.
+
+Điểm đối khớp khuôn mặt phải vượt qua ngưỡng quy định.
+
+Độ tin cậy của OCR phải vượt qua ngưỡng quy định.
+
+Không cho phép trùng lặp thông tin danh tính.
+
+--------------------------------------------------
+
+# NHIỆM VỤ 7
+
+Tạo các Câu chuyện người dùng (User Stories).
+
+Sử dụng định dạng sau:
+
+Với vai trò là <Tác nhân> (As a <Role>)
+
+Tôi muốn <Mục tiêu> (I want to <Goal>)
+
+Để <Giá trị kinh doanh> (So that <Business Value>)
+
+Bao gồm Tiêu chí chấp nhận (Acceptance Criteria) sử dụng cấu trúc Giả sử / Khi / Thì (Given / When / Then).
+
+Tạo tối thiểu 15 Câu chuyện người dùng.
+
+--------------------------------------------------
+
+# NHIỆM VỤ 8
+
+Tạo các Ca sử dụng (Use Cases).
+
+Với mỗi Ca sử dụng, bao gồm:
+
+Mã ca sử dụng (Use Case ID)
+
+Tên ca sử dụng (Use Case Name)
+
+Tác nhân (Actor)
+
+Điều kiện tiên quyết (Preconditions)
+
+Tác nhân/Sự kiện kích hoạt (Trigger)
+
+Luồng xử lý chính (Main Flow)
+
+Luồng xử lý thay thế (Alternative Flow)
+
+Luồng xử lý ngoại lệ (Exception Flow)
+
+Điều kiện sau khi hoàn thành (Postconditions)
+
+Mức độ ưu tiên (Priority)
+
+--------------------------------------------------
+
+# NHIỆM VỤ 9
+
+Xác định các Rủi ro có thể xảy ra (Risks).
+
+Với mỗi rủi ro, bao gồm:
+
+Rủi ro (Risk)
+
+Tác động (Impact)
+
+Khả năng xảy ra (Likelihood)
+
+Biện pháp giảm thiểu (Mitigation)
+
+--------------------------------------------------
+
+# NHIỆM VỤ 10
+
+Đề xuất các cải tiến trong tương lai (Future enhancements).
+
+Ví dụ:
+
+Đăng nhập bằng sinh trắc học (Biometric login)
+
+Chữ ký số (Digital Signature)
+
+Video KYC
+
+Tầm soát phòng chống rửa tiền (AML Screening)
+
+AI phát hiện gian lận (Fraud Detection AI)
+
+Trung tâm thông báo (Notification Center)
+
+Trang tổng quan cho khách hàng (Customer Dashboard)
+
+--------------------------------------------------
+
+# ĐỊNH DẠNG ĐẦU RA
+
+Trả về kết quả phân tích theo các phần sau:
+
+1. Tóm tắt Dự án (Executive Summary)
+
+2. Các Tác nhân Tham gia Hệ thống (Actors)
+
+3. Quy trình Nghiệp vụ Chi tiết (Business Flow)
+
+4. Yêu cầu Chức năng (Functional Requirements)
+
+5. Yêu cầu Phi chức năng (Non-Functional Requirements)
+
+6. Các Giả định (Assumptions)
+
+7. Quy tắc Nghiệp vụ (Business Rules)
+
+8. Câu chuyện Người dùng (User Stories)
+
+9. Ca Sử dụng (Use Cases)
+
+10. Rủi ro & Biện pháp Giảm thiểu (Risks & Mitigations)
+
+11. Đề xuất Cải tiến Tương lai (Future Enhancements)
+
+12. Kết luận (Conclusion)
+
+Sử dụng ngôn ngữ Phân tích Nghiệp vụ chuyên nghiệp.
